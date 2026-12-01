@@ -1,0 +1,633 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf8" />
+    <title>MSDriver Tour Lombok</title>
+    <meta
+      name="viewport"
+      content="width=device-width,initial-scale=1,viewport-fit=cover"
+    />
+    <style>
+      :root {
+        color-scheme: light;
+        box-sizing: border-box;
+        padding-top: env(safe-area-inset-top, 0px);
+        padding-bottom: env(safe-area-inset-bottom, 0px);
+      }
+      html {
+        scroll-padding-top: env(safe-area-inset-top, 0px);
+      }
+      body {
+        margin: 0;
+        padding: 0;
+        font:
+          14px -apple-system,
+          BlinkMacSystemFont,
+          sans-serif;
+        background: #fff;
+        color: #000;
+      }
+      img {
+        max-width: 100%;
+      }
+      [hidden]:not([hidden="until-found" i]) {
+        display: none !important;
+      }
+    </style>
+  </head>
+  <body>
+    <meta name="claude:viewport-fit-sides" content="cover" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@500;600;700&family=Hanken+Grotesk:wght@400;500;600;700&family=Caveat:wght@700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+
+    <header class="nav">
+      <a class="logo" href="#top" aria-label="MSDriver and Tour, home"
+        ><b>MSDriver<i>&amp;</i>Tour</b><small>Guide Destination</small></a
+      >
+      <ul>
+        <li><a href="#destinasi">Destinations</a></li>
+        <li><a href="#tarif">Services &amp; Rates</a></li>
+        <li><a href="#kenapa">Why Us</a></li>
+        <li><a href="#ulasan">Reviews</a></li>
+        <li><a href="#galeri">Gallery</a></li>
+        <li><a href="#kontak">Contact</a></li>
+      </ul>
+      <div class="r">
+        <button class="pill dark" data-book>
+          Ask for a Rate <span aria-hidden="true">→</span>
+        </button>
+      </div>
+    </header>
+
+    <div id="top" class="journey">
+      <div class="stage">
+        <canvas
+          id="gl"
+          aria-label="3D illustration of booking an MSDriver driver and tour guide in Lombok"
+          role="img"
+        ></canvas>
+        <div class="veil"></div>
+        <div class="steps">
+          <article class="step on" data-i="0">
+            <p class="eyebrow">Step 1 · Find a service</p>
+            <h1>Explore Lombok <span class="o">without the hassle.</span></h1>
+            <p>
+              Professional drivers and tour guides from Tetebatu, East Lombok.
+              Here is the complete booking journey, from first message to review.
+            </p>
+            <form class="card search" id="search">
+              <div class="f">
+                <label for="svc">SERVICE</label>
+                <select id="svc">
+                  <option value="Car rental + driver">
+                    Car rental + driver
+                  </option>
+                  <option value="Tour &amp; guide">Tour &amp; guide</option>
+                  <option value="Hotel or airport transfer">Hotel or airport transfer</option>
+                </select>
+              </div>
+              <div class="f">
+                <label for="dst">DESTINATION</label>
+                <select id="dst"></select>
+              </div>
+              <button class="go" aria-label="Ask for a rate">→</button>
+            </form>
+            <div class="stats">
+              <div><strong>Tetebatu</strong><span>Lombok Timur</span></div>
+              <div><strong>US$30–100</strong><span>Rate range</span></div>
+              <div><strong>Any time</strong><span>Ready to help</span></div>
+            </div>
+          </article>
+
+          <article class="step" data-i="1">
+            <p class="eyebrow">Step 2 · Initial contact</p>
+            <h2>Ask First, <span class="o">It is Free.</span></h2>
+            <p>
+              Chat via WhatsApp, DM, or phone. Ask about vehicle availability
+              and rates.
+            </p>
+            <div class="card hide-m">
+              <div class="chat">
+                <div class="l">Hi, is a driver available tomorrow?</div>
+                <div class="rr">Yes. May I have your trip details?</div>
+                <div class="l">Sure, and please share the rate.</div>
+              </div>
+              <button class="btn-wide" data-book>Chat now</button>
+            </div>
+          </article>
+
+          <article class="step" data-i="2">
+            <p class="eyebrow">Step 3 · Trip details</p>
+            <h2>Five Details <span class="o">We Need to Know.</span></h2>
+            <p>
+              Complete details let us confirm the rate and schedule from the start.
+              There are no surprises on departure day.
+            </p>
+            <div class="card hide-m">
+              <b>Trip details</b> · example
+              <div class="specs">
+                <div><small>DATE</small><strong>Sat, 14 Dec</strong></div>
+                <div><small>PICKUP TIME</small><strong>07.30</strong></div>
+                <div>
+                  <small>ROUTE / DESTINATION</small><strong>Tetebatu → Senaru</strong>
+                </div>
+                <div><small>NUMBER OF PEOPLE</small><strong>4 people</strong></div>
+                <div style="grid-column: 1/-1">
+                  <small>RENTAL DURATION</small><strong>Full day</strong>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="step" data-i="3">
+            <p class="eyebrow">Step 4 · Quote</p>
+            <h2>Clear Rates, <span class="o">With Written Details.</span></h2>
+            <p>
+              You receive the rate with inclusions and exclusions clearly listed.
+              Our rates start at US$30 and reach US$100, depending on the route
+              and duration.
+            </p>
+            <div class="card hide-m">
+              <b>Details we send</b>
+              <ul class="chk" style="margin-top: 10px">
+                <li><span>Fuel</span><span>Listed</span></li>
+                <li><span>Tolls</span><span>Listed</span></li>
+                <li><span>Parking</span><span>Listed</span></li>
+                <li><span>Overtime</span><span>Listed</span></li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="step" data-i="4">
+            <p class="eyebrow">Step 5 · Agreement</p>
+            <h2>Sounds Good? <span class="o">Secure the Schedule.</span></h2>
+            <p>
+              Once the price is agreed, simply book through WhatsApp or the form.
+              The schedule is secured with a deposit or payment arrangement.
+            </p>
+            <div class="card hide-m">
+              <ul class="chk">
+                <li><span>Price agreed</span><span>Deal</span></li>
+                <li>
+                  <span>Booking via WhatsApp or form</span
+                  ><span>Sent</span>
+                </li>
+                <li class="wait">
+                  <span>Deposit or payment arrangement</span
+                  ><span>Secure schedule</span>
+                </li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="step" data-i="5">
+            <p class="eyebrow">Step 6 · One-day confirmation</p>
+            <h2>
+              The Day Before, <span class="o">Everything is Confirmed.</span>
+            </h2>
+            <p>
+              We remind you of the schedule and send the plate number, vehicle
+              type, and driver contact for your pickup.
+            </p>
+            <div class="card hide-m">
+              <b>Example confirmation message</b>
+              <div class="specs">
+                <div><small>PLATE NUMBER</small><strong>DR 0000 XX</strong></div>
+                <div>
+                  <small>VEHICLE TYPE</small><strong>7-seat MPV</strong>
+                </div>
+                <div style="grid-column: 1/-1">
+                  <small>DRIVER CONTACT</small
+                  ><strong>Driver name &amp; number</strong>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="step" data-i="6">
+            <p class="eyebrow">Step 7 · Departure day</p>
+            <h2>Your Driver is Ready, <span class="o">Let's Go.</span></h2>
+            <p>
+              The driver arrives 15 to 30 minutes early, then takes you along
+              the agreed route with friendly, safe service.
+            </p>
+            <div class="card hide-m">
+              <ul class="chk">
+                <li>
+                  <span>Driver arrives 15–30 minutes early</span
+                  ><span>Ready</span>
+                </li>
+                <li><span>Luggage loaded</span><span>Ready</span></li>
+                <li class="wait">
+                  <span>Depart on the agreed route</span><span>Go</span>
+                </li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="step" data-i="7">
+            <p class="eyebrow">Step 8 · Payment &amp; review</p>
+            <h2>
+              Arrive with a Smile, <span class="o">Leave a Review.</span>
+            </h2>
+            <p>
+              The remaining payment is settled after the trip. Your review on
+              Google Maps or social media helps other travelers find us.
+            </p>
+            <div class="card hide-m">
+              <div class="row">
+                <b>How was your trip?</b
+                ><span class="stars" aria-hidden="true">★★★★★</span>
+              </div>
+              <button class="btn-wide" data-book>
+                Plan your next trip
+              </button>
+            </div>
+          </article>
+        </div>
+        <div class="hand" id="hand">
+          Sit back and relax,<br />we drive.
+        </div>
+        <nav class="prog" aria-label="Booking steps">
+          <div class="items" id="prog"></div>
+          <button class="skip" id="skip">Skip ↓</button>
+        </nav>
+      </div>
+    </div>
+
+    <section class="blk gut" id="destinasi">
+      <div class="wrap">
+        <div class="sec-h">
+          <h2>Where to Go? <span class="o">We will take you.</span></h2>
+          <p>
+            Popular destinations travelers often request. Choose one or create
+            your own route.
+          </p>
+        </div>
+        <h3 class="grp">Driver services</h3>
+        <div class="docs" id="docsA"></div>
+        <h3 class="grp">Tours &amp; guides in Tetebatu</h3>
+        <div class="docs" id="docsB"></div>
+      </div>
+    </section>
+
+    <section class="blk band gut" id="tarif">
+      <div class="wrap">
+        <div class="sec-h">
+          <h2>Clear Rates <span class="o">Before You Commit.</span></h2>
+          <p>
+            Rates range from US$30 to US$100, depending on route and duration.
+            Fuel, tolls, parking, and overtime are always listed in the quote.
+          </p>
+        </div>
+        <div class="plans">
+          <div class="plan">
+            <h3>Driver</h3>
+            <div class="nm">Car + Driver</div>
+            <p class="sub">Explore Lombok on your own schedule.</p>
+            <ul>
+              <li>Professional driver</li>
+              <li>Route based on your preferences</li>
+              <li>Rate sent before commitment</li>
+              <li>Fuel, toll, parking, and overtime details</li>
+            </ul>
+            <button class="pill" data-book data-svc="Car rental + driver">
+              Ask for a rate
+            </button>
+          </div>
+          <div class="plan hot">
+            <span class="badge">Most popular</span>
+            <h3>Tour &amp; Guide</h3>
+            <div class="nm">Explore Tetebatu</div>
+            <p class="sub">Waterfalls, rice fields, the monkey forest, and village attractions.</p>
+            <ul>
+              <li>A guide who knows the area</li>
+              <li>Tetebatu waterfalls &amp; rice-field route</li>
+              <li>Weaving village and cultural village visits</li>
+              <li>Flexible schedule</li>
+            </ul>
+            <button class="pill or" data-book data-svc="Tour &amp; guide">
+              Ask for a rate
+            </button>
+          </div>
+          <div class="plan">
+            <h3>Transfer</h3>
+            <div class="nm">Hotel &amp; Harbor</div>
+            <p class="sub">
+              On-time rides to hotels, harbors, and other destinations.
+            </p>
+            <ul>
+              <li>Pickup at your chosen location</li>
+              <li>Arrives early</li>
+              <li>Plate and driver details one day before</li>
+              <li>Payment settled after the trip</li>
+            </ul>
+            <button class="pill" data-book data-svc="Hotel or airport transfer">
+              Ask for a rate
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="blk gut" id="kenapa">
+      <div class="wrap">
+        <div class="sec-h">
+          <h2>A Smooth Journey, <span class="o">From the Start.</span></h2>
+          <p>
+            We keep every step organized so you always know what happens next.
+          </p>
+        </div>
+        <div class="why">
+          <div class="q">
+            <svg
+              class="ic"
+              viewBox="0 0 40 40"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <rect x="7" y="6" width="26" height="28" rx="4" />
+              <path d="M13 14h14M13 20h14M13 26h8" />
+            </svg>
+            <h3>Written rates</h3>
+            <p>
+              Inclusion and exclusion details are sent before you decide, so
+              there are no unexpected costs.
+            </p>
+          </div>
+          <div class="q">
+            <svg
+              class="ic"
+              viewBox="0 0 40 40"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <circle cx="20" cy="20" r="14" />
+              <path d="M20 11v9l6 4" />
+            </svg>
+            <h3>Arrive early</h3>
+            <p>
+              The driver is on standby 15 to 30 minutes before pickup, so you
+              never need to wait.
+            </p>
+          </div>
+          <div class="q">
+            <svg
+              class="ic"
+              viewBox="0 0 40 40"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path d="M6 12l14 10 14-10" />
+              <rect x="6" y="9" width="28" height="22" rx="4" />
+            </svg>
+            <h3>One-day confirmation</h3>
+            <p>
+              The day before, you receive the plate number, vehicle type, and
+              driver contact.
+            </p>
+          </div>
+          <div class="big">
+            <strong>Tetebatu</strong
+            ><span
+              >Based in Sikur, East Lombok. Ready to be contacted anytime.</span
+            >
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="blk band gut" id="ulasan">
+      <div class="wrap">
+        <div class="sec-h">
+          <div>
+            <h2>
+              Trusted by Travelers,
+              <span class="o">From the Very First Trip.</span>
+            </h2>
+            <p>
+              Real experiences from customers exploring Lombok with us.
+            </p>
+          </div>
+          <div class="review-score" aria-label="Average rating 5 out of 5">
+            <strong>5.0</strong>
+            <div>
+              <span class="review-stars" aria-hidden="true">★★★★★</span>
+              <small>Customer rating</small>
+            </div>
+          </div>
+        </div>
+        <div class="reviews">
+          <article class="review">
+            <div class="review-top">
+              <span class="avatar" aria-hidden="true">IC</span>
+              <div>
+                <h3>Iban Cosconera</h3>
+                <p>Family tour · Lombok</p>
+              </div>
+              <span class="review-stars" aria-label="5 out of 5 stars"
+                >★★★★★</span
+              >
+            </div>
+            <blockquote>
+              “A friendly, communicative local guide who speaks English fluently.
+              He knows the culture and hidden corners of Tetebatu, making the
+              full-day tour exciting and memorable.”
+            </blockquote>
+          </article>
+          <article class="review">
+            <div class="review-top">
+              <span class="avatar" aria-hidden="true">CL</span>
+              <div>
+                <h3>Clara Lido</h3>
+                <p>Tour guide · Tetebatu</p>
+              </div>
+              <span class="review-stars" aria-label="5 out of 5 stars"
+                >★★★★★</span
+              >
+            </div>
+            <blockquote>
+              “An amazing experience with San! He drove safely, speaks excellent
+              English and is learning Dutch, and knows the Tetebatu and Lombok
+              areas very well. A great choice for your trip.”
+            </blockquote>
+          </article>
+          <article class="review">
+            <div class="review-top">
+              <span class="avatar" aria-hidden="true">IH</span>
+              <div>
+                <h3>Isa Harbaken</h3>
+                <p>Transfer · East Lombok</p>
+              </div>
+              <span class="review-stars" aria-label="5 out of 5 stars"
+                >★★★★★</span
+              >
+            </div>
+            <blockquote>
+              “The driver was very friendly, especially San, who was quick to
+              help and carefully chose the best stopping and drop-off locations.”
+            </blockquote>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="blk gut" id="galeri">
+      <div class="wrap">
+        <div class="sec-h">
+          <div>
+            <h2>The Beauty of Lombok, <span class="o">In a Single Glance.</span></h2>
+            <p>
+              Scenic views, memorable journeys, and warm moments with travelers
+              across Lombok.
+            </p>
+          </div>
+        </div>
+        <div class="gallery" aria-label="Lombok travel gallery">
+          <figure class="gallery-item gallery-featured">
+            <img src="assets/img/1.jpeg" alt="Lombok sightseeing trip" loading="lazy" />
+          </figure>
+          <figure class="gallery-item">
+            <img src="assets/img/2.jpeg" alt="Natural scenery in Lombok" loading="lazy" />
+          </figure>
+          <figure class="gallery-item">
+            <img src="assets/img/3.jpeg" alt="Adventure in Lombok" loading="lazy" />
+          </figure>
+          <figure class="gallery-item">
+            <img src="assets/img/4.jpeg" alt="Nature attraction in Lombok" loading="lazy" />
+          </figure>
+          <figure class="gallery-item">
+            <img src="assets/img/5.jpeg" alt="Tetebatu travel destination" loading="lazy" />
+          </figure>
+          <figure class="gallery-item">
+            <img src="assets/img/6.jpeg" alt="A Lombok travel moment" loading="lazy" />
+          </figure>
+          <figure class="gallery-item">
+            <img src="assets/img/7.jpeg" alt="Scenery in East Lombok" loading="lazy" />
+          </figure>
+          <figure class="gallery-item">
+            <img src="assets/img/8.jpeg" alt="Travelers exploring Lombok" loading="lazy" />
+          </figure>
+          <figure class="gallery-item">
+            <img src="assets/img/9.jpeg" alt="A Lombok tour experience" loading="lazy" />
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <footer class="gut" id="kontak">
+      <div class="wrap">
+        <div class="cta">
+          <h2>
+            Ready to go?
+            <span class="o" style="color: var(--gold)"
+              >Send us your trip details.</span
+            >
+          </h2>
+          <div class="acts">
+            <button
+              class="pill or"
+              data-book
+              style="padding: 15px 28px; font-size: 14px"
+            >
+              Ask for a rate →</button
+            ><a
+              class="pill"
+              href="https://wa.me/message/S6EJZU3MKMLGI1"
+              target="_blank"
+              rel="noopener"
+              style="padding: 15px 24px; font-size: 14px"
+              >Chat on WhatsApp ↗</a
+            >
+          </div>
+        </div>
+        <div class="contact">
+          <div>
+            <h3>MSDriver &amp; Tour Guide Destination</h3>
+            <p>
+              Professional drivers and tour guides for nature and city
+              destinations across Lombok, with comfort and safety as priorities.
+            </p>
+          </div>
+          <div>
+            <h3>Address</h3>
+            <p>
+              Jl. Raya Tetebatu, Tetebatu, Kec. Sikur, Kab. Lombok Timur, Nusa
+              Tenggara Barat
+            </p>
+            <p>
+              <a
+                href="https://www.google.com/maps/search/?api=1&amp;query=MSDriver+and+Tour+Guide+Tetebatu"
+                target="_blank"
+                rel="noopener"
+                >Open in Google Maps ↗</a
+              >
+            </p>
+          </div>
+          <div>
+            <h3>Contact</h3>
+            <p>Phone: 081803694277</p>
+            <p>Email: msdrivertourguide@gmail.com</p>
+          </div>
+          <div>
+            <h3>Links</h3>
+            <p>
+              <a
+                href="https://wisatatetebatu.com/"
+                target="_blank"
+                rel="noopener"
+                >Tetebatu Tourism ↗</a
+              >
+            </p>
+            <p>
+              <a
+                href="https://portal-desa-tetebatu.lovestoblog.com/"
+                target="_blank"
+                rel="noopener"
+                >Tetebatu Village Portal ↗</a
+              >
+            </p>
+          </div>
+        </div>
+        <div class="fine">
+          <span>© 2026 MSDriver &amp; Tour Guide Destination</span
+          ><span>Tetebatu · Lombok Timur</span>
+        </div>
+      </div>
+    </footer>
+
+    <div class="modal" id="modal" hidden>
+      <div class="dlg" role="dialog" aria-modal="true" aria-label="Ask for a rate">
+        <aside>
+          <h3>Ask for a Rate</h3>
+          <ol id="mnav">
+            <li>Service</li>
+            <li>Details</li>
+            <li>Send</li>
+          </ol>
+        </aside>
+        <main id="mbody"></main>
+      </div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="js/script.js"></script>
+  </body>
+</html>
