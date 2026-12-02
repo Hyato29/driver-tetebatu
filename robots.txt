@@ -1,5 +1,4 @@
 User-agent: *
-Disallow: /admin/
 Allow: /
 
-Sitemap: https://msdrivetetebatu.com/sitemap.xml
+Sitemap: https://msdriver-tetebatu.netlify.app/sitemap.xml
