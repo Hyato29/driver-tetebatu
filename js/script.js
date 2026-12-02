@@ -1,102 +1,430 @@
+const EN_ID = {
+  "MSDriver and Tour, home": "MSDriver dan Tour, beranda",
+  "Guide Destination": "Pemandu Wisata Destinasi",
+  Destinations: "Destinasi",
+  "Services & Rates": "Layanan & Tarif",
+  "Why Us": "Kenapa Kami",
+  Reviews: "Ulasan",
+  Gallery: "Galeri",
+  Contact: "Kontak",
+  "Ask for a Rate": "Tanya Tarif",
+  "Open navigation menu": "Buka menu navigasi",
+  "Close navigation menu": "Tutup menu navigasi",
+  "Choose language": "Pilih bahasa",
+  "3D illustration of booking an MSDriver driver and tour guide in Lombok":
+    "Ilustrasi 3D pemesanan driver dan pemandu wisata MSDriver di Lombok",
+  "Step 1 · Find a service": "Langkah 1 · Temukan layanan",
+  "Explore Lombok": "Jelajahi Lombok",
+  "without the hassle.": "tanpa repot.",
+  "Professional drivers and tour guides from Tetebatu, East Lombok. Here is the complete booking journey, from first message to review.":
+    "Driver profesional dan pemandu wisata dari Tetebatu, Lombok Timur. Berikut alur pemesanan lengkap, dari pesan pertama hingga ulasan.",
+  SERVICE: "LAYANAN",
+  "Car rental + driver": "Sewa mobil + driver",
+  "Tour & guide": "Tur & pemandu wisata",
+  "Hotel or airport transfer": "Antar-jemput hotel atau bandara",
+  "Explore Lombok on your own schedule":
+    "Jelajahi Lombok dengan jadwal Anda sendiri",
+  "Guide for waterfalls, rice fields, and villages":
+    "Pemandu untuk air terjun, sawah, dan desa",
+  "Hotels, harbors, and other pickup locations":
+    "Hotel, pelabuhan, dan lokasi penjemputan lainnya",
+  DESTINATION: "TUJUAN",
+  "Ask for a rate": "Tanya tarif",
+  "Lombok Timur": "Lombok Timur",
+  "Rate range": "Rentang tarif",
+  "Any time": "Kapan saja",
+  "Ready to help": "Siap membantu",
+  "Step 2 · Initial contact": "Langkah 2 · Kontak awal",
+  "Ask First,": "Tanya dulu,",
+  "It is Free.": "gratis.",
+  "Chat via WhatsApp, DM, or phone. Ask about vehicle availability and rates.":
+    "Hubungi kami melalui WhatsApp, DM, atau telepon. Tanyakan ketersediaan kendaraan dan tarif.",
+  "Hi, is a driver available tomorrow?": "Halo, apakah driver tersedia besok?",
+  "Yes. May I have your trip details?":
+    "Tersedia. Boleh tahu detail perjalanan Anda?",
+  "Sure, and please share the rate.": "Tentu, sekalian informasikan tarifnya.",
+  "Chat now": "Chat sekarang",
+  "Step 3 · Trip details": "Langkah 3 · Detail perjalanan",
+  "Five Details": "Lima hal",
+  "We Need to Know.": "yang perlu kami ketahui.",
+  "Complete details let us confirm the rate and schedule from the start. There are no surprises on departure day.":
+    "Detail lengkap membantu kami memastikan tarif dan jadwal sejak awal. Tidak ada kejutan pada hari keberangkatan.",
+  "Trip details": "Detail perjalanan",
+  example: "contoh",
+  DATE: "TANGGAL",
+  "Sat, 14 Dec": "Sab, 14 Des",
+  "PICKUP TIME": "JAM JEMPUT",
+  "ROUTE / DESTINATION": "RUTE / TUJUAN",
+  "NUMBER OF PEOPLE": "JUMLAH ORANG",
+  "4 people": "4 orang",
+  "RENTAL DURATION": "DURASI SEWA",
+  "Full day": "Sehari penuh",
+  "Step 4 · Quote": "Langkah 4 · Penawaran",
+  "Clear Rates,": "Tarif jelas,",
+  "With Written Details.": "dengan rincian tertulis.",
+  "You receive the rate with inclusions and exclusions clearly listed. Our rates start at US$30 and reach US$100, depending on the route and duration.":
+    "Anda menerima tarif beserta rincian yang termasuk dan tidak termasuk. Tarif kami mulai dari US$30 hingga US$100, tergantung rute dan durasi.",
+  "Details we send": "Rincian yang kami kirim",
+  Fuel: "BBM",
+  Listed: "Dirinci",
+  Tolls: "Tol",
+  Parking: "Parkir",
+  Overtime: "Waktu tambahan",
+  "Step 5 · Agreement": "Langkah 5 · Kesepakatan",
+  "Sounds Good?": "Cocok?",
+  "Secure the Schedule.": "Kunci jadwalnya.",
+  "Once the price is agreed, simply book through WhatsApp or the form. The schedule is secured with a deposit or payment arrangement.":
+    "Setelah harga disepakati, lakukan pemesanan melalui WhatsApp atau formulir. Jadwal dikunci dengan uang muka atau kesepakatan pembayaran.",
+  "Price agreed": "Harga disepakati",
+  Deal: "Sepakat",
+  "Booking via WhatsApp or form": "Pesan melalui WhatsApp atau formulir",
+  Sent: "Terkirim",
+  "Deposit or payment arrangement": "Uang muka atau kesepakatan pembayaran",
+  "Secure schedule": "Jadwal terkunci",
+  "Step 6 · One-day confirmation": "Langkah 6 · Konfirmasi sehari sebelumnya",
+  "The Day Before,": "Sehari sebelumnya,",
+  "Everything is Confirmed.": "semua dikonfirmasi.",
+  "We remind you of the schedule and send the plate number, vehicle type, and driver contact for your pickup.":
+    "Kami mengingatkan jadwal dan mengirim nomor polisi, jenis kendaraan, serta kontak driver yang menjemput Anda.",
+  "Example confirmation message": "Contoh pesan konfirmasi",
+  "PLATE NUMBER": "NOMOR POLISI",
+  "VEHICLE TYPE": "JENIS KENDARAAN",
+  "7-seat MPV": "MPV 7 kursi",
+  "DRIVER CONTACT": "KONTAK DRIVER",
+  "Driver name & number": "Nama & nomor driver",
+  "Step 7 · Departure day": "Langkah 7 · Hari keberangkatan",
+  "Your Driver is Ready,": "Driver Anda sudah siap,",
+  "Let's Go.": "mari berangkat.",
+  "The driver arrives 15 to 30 minutes early, then takes you along the agreed route with friendly, safe service.":
+    "Driver tiba 15 hingga 30 menit lebih awal, lalu mengantar Anda melalui rute yang disepakati dengan ramah dan aman.",
+  "Driver arrives 15–30 minutes early": "Driver tiba 15–30 menit lebih awal",
+  Ready: "Siap",
+  "Luggage loaded": "Bagasi dimuat",
+  "Depart on the agreed route": "Berangkat sesuai rute",
+  Go: "Berangkat",
+  "Step 8 · Payment & review": "Langkah 8 · Pembayaran & ulasan",
+  "Arrive with a Smile,": "Tiba dengan senyum,",
+  "Leave a Review.": "tinggalkan ulasan.",
+  "The remaining payment is settled after the trip. Your review on Google Maps or social media helps other travelers find us.":
+    "Sisa pembayaran dilunasi setelah perjalanan. Ulasan Anda di Google Maps atau media sosial membantu wisatawan lain menemukan kami.",
+  "How was your trip?": "Bagaimana perjalanan Anda?",
+  "Plan your next trip": "Rencanakan perjalanan berikutnya",
+  "Sit back and relax,": "Duduk santai saja,",
+  "we drive.": "kami yang mengemudi.",
+  "Booking steps": "Langkah pemesanan",
+  "Skip ↓": "Lewati ↓",
+  Discover: "Temukan",
+  Details: "Detail",
+  Agreement: "Kesepakatan",
+  Confirm: "Konfirmasi",
+  Departure: "Keberangkatan",
+  Review: "Ulasan",
+  Rate: "Tarif",
+  Service: "Layanan",
+  Send: "Kirim",
+  "Where to Go?": "Mau ke mana?",
+  "We will take you.": "Kami siap mengantar.",
+  "Popular destinations travelers often request. Choose one or create your own route.":
+    "Destinasi favorit yang sering dipesan. Pilih salah satu atau tentukan rute Anda sendiri.",
+  "Driver services": "Layanan driver",
+  "Tours & guides in Tetebatu": "Tur & pemandu di Tetebatu",
+  "Clear Rates": "Tarif Jelas",
+  "Before You Commit.": "Sebelum Sepakat.",
+  "Rates range from US$30 to US$100, depending on route and duration. Fuel, tolls, parking, and overtime are always listed in the quote.":
+    "Tarif berkisar US$30 hingga US$100, tergantung rute dan durasi. BBM, tol, parkir, dan waktu tambahan selalu dirinci dalam penawaran.",
+  Driver: "Driver",
+  "Car + Driver": "Mobil + Driver",
+  "Explore Lombok on your own schedule.":
+    "Jelajahi Lombok dengan jadwal Anda sendiri.",
+  "Professional driver": "Driver profesional",
+  "Route based on your preferences": "Rute sesuai keinginan Anda",
+  "Rate sent before commitment": "Tarif dikirim sebelum kesepakatan",
+  "Fuel, toll, parking, and overtime details":
+    "Rincian BBM, tol, parkir, dan waktu tambahan",
+  "Most popular": "Paling populer",
+  "Tour & Guide": "Tur & Pemandu",
+  "Explore Tetebatu": "Jelajahi Tetebatu",
+  "Waterfalls, rice fields, the monkey forest, and village attractions.":
+    "Air terjun, sawah, hutan monyet, dan atraksi desa.",
+  "A guide who knows the area": "Pemandu yang mengenal daerah ini",
+  "Tetebatu waterfalls & rice-field route": "Rute air terjun & sawah Tetebatu",
+  "Weaving village and cultural village visits":
+    "Kunjungan desa tenun dan desa budaya",
+  "Flexible schedule": "Jadwal fleksibel",
+  Transfer: "Antar-jemput",
+  "Hotel & Harbor": "Hotel & Pelabuhan",
+  "On-time rides to hotels, harbors, and other destinations.":
+    "Antar tepat waktu ke hotel, pelabuhan, dan tujuan lainnya.",
+  "Pickup at your chosen location": "Penjemputan di lokasi pilihan Anda",
+  "Arrives early": "Tiba lebih awal",
+  "Plate and driver details one day before":
+    "Info nomor polisi dan driver sehari sebelumnya",
+  "Payment settled after the trip": "Pembayaran dilunasi setelah perjalanan",
+  "A Smooth Journey,": "Perjalanan Nyaman,",
+  "From the Start.": "Sejak Awal.",
+  "We keep every step organized so you always know what happens next.":
+    "Kami mengatur setiap tahap agar Anda selalu tahu proses selanjutnya.",
+  "Written rates": "Tarif tertulis",
+  "Inclusion and exclusion details are sent before you decide, so there are no unexpected costs.":
+    "Rincian yang termasuk dan tidak termasuk dikirim sebelum Anda memutuskan, sehingga tidak ada biaya tak terduga.",
+  "Arrive early": "Datang lebih awal",
+  "The driver is on standby 15 to 30 minutes before pickup, so you never need to wait.":
+    "Driver siap 15 hingga 30 menit sebelum penjemputan, jadi Anda tidak perlu menunggu.",
+  "One-day confirmation": "Konfirmasi sehari sebelumnya",
+  "The day before, you receive the plate number, vehicle type, and driver contact.":
+    "Sehari sebelumnya, Anda menerima nomor polisi, jenis kendaraan, dan kontak driver.",
+  "Based in Sikur, East Lombok. Ready to be contacted anytime.":
+    "Berbasis di Sikur, Lombok Timur. Siap dihubungi kapan saja.",
+  "Trusted by Travelers,": "Dipercaya Pelanggan,",
+  "From the Very First Trip.": "Sejak Perjalanan Pertama.",
+  "Real experiences from customers exploring Lombok with us.":
+    "Pengalaman nyata pelanggan yang menjelajahi Lombok bersama kami.",
+  "Average rating 5 out of 5": "Rating rata-rata 5 dari 5",
+  "Customer rating": "Penilaian pelanggan",
+  "5 out of 5 stars": "5 dari 5 bintang",
+  "Family tour · Lombok": "Wisata keluarga · Lombok",
+  "A friendly, communicative local guide who speaks English fluently. He knows the culture and hidden corners of Tetebatu, making the full-day tour exciting and memorable.":
+    "Pemandu lokal yang ramah, komunikatif, dan fasih berbahasa Inggris. Ia memahami budaya dan sudut-sudut tersembunyi Tetebatu, membuat tur seharian terasa seru dan berkesan.",
+  "An amazing experience with San! He drove safely, speaks excellent English and is learning Dutch, and knows the Tetebatu and Lombok areas very well. A great choice for your trip.":
+    "Pengalaman luar biasa bersama San! Ia mengemudi dengan aman, fasih berbahasa Inggris (dan sedang belajar bahasa Belanda), serta sangat mengenal Tetebatu dan Lombok. Pilihan tepat untuk perjalanan Anda.",
+  "Transfer · East Lombok": "Antar-jemput · Lombok Timur",
+  "The driver was very friendly, especially San, who was quick to help and carefully chose the best stopping and drop-off locations.":
+    "Pengemudinya sangat ramah, terutama San yang sigap membantu dan cermat memilih tempat berhenti serta lokasi turun terbaik.",
+  "The Beauty of Lombok,": "Pesona Lombok,",
+  "In a Single Glance.": "Dalam Sekilas Pandang.",
+  "Scenic views, memorable journeys, and warm moments with travelers across Lombok.":
+    "Pemandangan indah, perjalanan berkesan, dan momen hangat bersama wisatawan di Lombok.",
+  "Lombok travel gallery": "Galeri perjalanan Lombok",
+  "Lombok sightseeing trip": "Perjalanan wisata di Lombok",
+  "Natural scenery in Lombok": "Pemandangan alam Lombok",
+  "Adventure in Lombok": "Petualangan di Lombok",
+  "Nature attraction in Lombok": "Wisata alam Lombok",
+  "Tetebatu travel destination": "Destinasi wisata Tetebatu",
+  "A Lombok travel moment": "Momen perjalanan di Lombok",
+  "Scenery in East Lombok": "Pemandangan Lombok Timur",
+  "Travelers exploring Lombok": "Wisatawan menjelajahi Lombok",
+  "A Lombok tour experience": "Pengalaman tur di Lombok",
+  "Ready to go?": "Siap berangkat?",
+  "Send us your trip details.": "Kirim detail perjalanan Anda.",
+  "Chat on WhatsApp ↗": "Chat melalui WhatsApp ↗",
+  "MSDriver & Tour Guide Destination": "MSDriver & Pemandu Wisata Destinasi",
+  "Professional drivers and tour guides for nature and city destinations across Lombok, with comfort and safety as priorities.":
+    "Driver profesional dan pemandu wisata untuk destinasi alam maupun kota di Lombok, dengan kenyamanan dan keamanan sebagai prioritas.",
+  Address: "Alamat",
+  "Open in Google Maps ↗": "Buka di Google Maps ↗",
+  "Phone: 081803694277": "Telepon: 081803694277",
+  Links: "Tautan",
+  "Tetebatu Tourism ↗": "Wisata Tetebatu ↗",
+  "Tetebatu Village Portal ↗": "Portal Desa Tetebatu ↗",
+  "Tetebatu · Lombok Timur": "Tetebatu · Lombok Timur",
+  "Ask for a rate": "Tanya Tarif",
+  Close: "Tutup",
+  "What service do you need?": "Layanan apa yang Anda butuhkan?",
+  "Choose one. You can adjust it in chat later.":
+    "Pilih satu. Anda bisa mengubahnya nanti melalui chat.",
+  "Destination or route": "Tujuan atau rute",
+  "Destination / route": "Tujuan / rute",
+  "Not decided yet": "Belum menentukan",
+  "(I will explain it)": "(akan saya jelaskan)",
+  "Continue →": "Lanjut →",
+  "Trip details": "Detail perjalanan",
+  Date: "Tanggal",
+  "Pickup time": "Jam jemput",
+  "Number of people": "Jumlah orang",
+  "Rental duration": "Durasi sewa",
+  "Half day": "Setengah hari",
+  "2 days": "2 hari",
+  "3 days or more": "3 hari atau lebih",
+  "← Back": "← Kembali",
+  "Send via WhatsApp": "Kirim melalui WhatsApp",
+  "This message is prefilled. You can edit it before sending.":
+    "Pesan ini sudah terisi. Anda bisa mengubahnya sebelum dikirim.",
+  "Message copied.": "Pesan disalin.",
+  "Text selected. Copy it using your device.":
+    "Teks sudah dipilih. Salin menggunakan perangkat Anda.",
+  "Copy message": "Salin pesan",
+  "Open WhatsApp ↗": "Buka WhatsApp ↗",
+  Choose: "Pilih",
+  "Ask about the route": "Tanya rute",
+  "Choose a destination": "Pilih tujuan",
+  "Benang Kelambu": "Air Terjun Benang Kelambu",
+  "Monkey Forest": "Hutan Monyet",
+  "Bangsal Harbor": "Pelabuhan Bangsal",
+  "Sarang Walet Waterfall": "Air Terjun Sarang Walet",
+  "Durian Indah Waterfall": "Air Terjun Durian Indah",
+  "Tetebatu Rice Fields": "Sawah Tetebatu",
+  "Pringgasela Weaving Village": "Desa Tenun Pringgasela",
+  "Loyok Tourism Village": "Desa Wisata Loyok",
+  "Pantai Selong Belanak": "Pantai Selong Belanak",
+  "Air Terjun Sendang Gile": "Air Terjun Sendang Gile",
+};
+let currentLang = "en";
+const ORIGINAL_TEXT = new WeakMap();
+const ORIGINAL_ATTRIBUTES = new WeakMap();
+function normalizeText(value) {
+  return value.replace(/\s+/g, " ").trim();
+}
+function translated(value, lang) {
+  const text = normalizeText(value);
+  if (lang === "id") return EN_ID[text] || text;
+  const entry = Object.entries(EN_ID).find(([, id]) => id === text);
+  return entry ? entry[0] : text;
+}
+function translatePage(lang) {
+  const changed = currentLang !== lang;
+  currentLang = lang;
+  document.documentElement.lang = lang;
+  const walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
+  let node;
+  while ((node = walker.nextNode())) {
+    if (!ORIGINAL_TEXT.has(node)) ORIGINAL_TEXT.set(node, node.nodeValue);
+    const original = ORIGINAL_TEXT.get(node);
+    const text = normalizeText(original);
+    if (!text) continue;
+    const replacement = lang === "id" ? EN_ID[text] || text : text;
+    const leading = original.match(/^\s*/)[0];
+    const trailing = original.match(/\s*$/)[0];
+    node.nodeValue = leading + replacement + trailing;
+  }
+  document.querySelectorAll("[aria-label], img[alt]").forEach((el) => {
+    if (!ORIGINAL_ATTRIBUTES.has(el)) ORIGINAL_ATTRIBUTES.set(el, {});
+    const originalAttributes = ORIGINAL_ATTRIBUTES.get(el);
+    ["aria-label", "alt"].forEach((attr) => {
+      if (el.hasAttribute(attr)) {
+        if (!(attr in originalAttributes)) {
+          originalAttributes[attr] = el.getAttribute(attr);
+        }
+        const original = originalAttributes[attr];
+        el.setAttribute(
+          attr,
+          lang === "id" ? EN_ID[normalizeText(original)] || original : original,
+        );
+      }
+    });
+  });
+  document.querySelectorAll("[data-lang]").forEach((button) => {
+    button.setAttribute("aria-pressed", String(button.dataset.lang === lang));
+  });
+  if (changed) dispatchEvent(new Event("msdriver-language-change"));
+}
+function sceneText(en, id) {
+  return currentLang === "id" ? id : en;
+}
+
 const SERVICES = [
   {
     n: "Car rental + driver",
     d: "Explore Lombok on your own schedule",
   },
   { n: "Tour & guide", d: "Guide for waterfalls, rice fields, and villages" },
-  { n: "Hotel or airport transfer", d: "Hotels, harbors, and other pickup locations" },
+  {
+    n: "Hotel or airport transfer",
+    d: "Hotels, harbors, and other pickup locations",
+  },
 ];
 const PLACES = [
   {
     n: "Benang Kelambu",
     a: "Aik Berik",
-    k: "falls",
     g: "A",
-    bg: "#cfe6e0",
+    image:
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Lombok_-_Benang_Kelambu_Waterfall.jpg/1280px-Lombok_-_Benang_Kelambu_Waterfall.jpg",
+    credit: "P. Hughes · CC BY 4.0",
+    source:
+      "https://commons.wikimedia.org/wiki/File:Lombok_-_Benang_Kelambu_Waterfall.jpg",
   },
   {
     n: "Pantai Selong Belanak",
     a: "Selong Belanak",
-    k: "beach",
     g: "A",
-    bg: "#f6e3bd",
+    image:
+      "https://upload.wikimedia.org/wikipedia/commons/d/d1/Selong_belanak_beach%2C_Lombok_Island.jpg",
+    credit: "Kaniasar23 · CC BY-SA 4.0",
+    source:
+      "https://commons.wikimedia.org/wiki/File:Selong_belanak_beach,_Lombok_Island.jpg",
   },
   {
     n: "Air Terjun Sendang Gile",
     a: "Senaru",
-    k: "falls",
     g: "A",
-    bg: "#d6e8d2",
+    image:
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Air_Terjun_Sendang_Gile.jpg/1280px-Air_Terjun_Sendang_Gile.jpg",
+    credit: "Cath1406 · CC BY-SA 4.0",
+    source:
+      "https://commons.wikimedia.org/wiki/File:Air_Terjun_Sendang_Gile.jpg",
   },
-  { n: "Gili Kondo", a: "Sambelia", k: "island", g: "A", bg: "#d3ecee" },
-  { n: "Sekotong", a: "Sekotong", k: "beach", g: "A", bg: "#fbe0c9" },
+  {
+    n: "Gili Kondo",
+    a: "Sambelia",
+    g: "A",
+    image:
+      "https://upload.wikimedia.org/wikipedia/commons/8/81/GILI_KONDO_-_EAST_LOMBOK.jpg",
+    credit: "LOMBOK RISE · CC BY-SA 3.0",
+    source:
+      "https://commons.wikimedia.org/wiki/File:GILI_KONDO_-_EAST_LOMBOK.jpg",
+  },
+  {
+    n: "Sekotong",
+    a: "Sekotong",
+    g: "A",
+    image:
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/T-shaped_Groin_in_West_Sekotong%2C_Lombok%2C_Indonesia.jpg/1280px-T-shaped_Groin_in_West_Sekotong%2C_Lombok%2C_Indonesia.jpg",
+    credit: "Naufal Farras · CC BY-SA 4.0",
+    source:
+      "https://commons.wikimedia.org/wiki/File:T-shaped_Groin_in_West_Sekotong,_Lombok,_Indonesia.jpg",
+  },
   {
     n: "Bangsal Harbor",
     a: "Bangsal",
-    k: "boat",
     g: "A",
-    bg: "#d6e4ee",
+    image:
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Sunset_di_pelabuhan_bangsal.jpg/1280px-Sunset_di_pelabuhan_bangsal.jpg",
+    credit: "Akhdanmp · CC BY-SA 4.0",
+    source:
+      "https://commons.wikimedia.org/wiki/File:Sunset_di_pelabuhan_bangsal.jpg",
   },
   {
     n: "Sarang Walet Waterfall",
     a: "Tetebatu",
-    k: "falls",
     g: "B",
-    bg: "#d3e8d8",
+    image:
+      "https://suarantb.com/wp-content/uploads/2024/07/rus-musim-liburan.jpg",
   },
   {
     n: "Durian Indah Waterfall",
     a: "Tetebatu",
-    k: "falls",
     g: "B",
-    bg: "#cfe6e0",
+    image:
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQuHULfT60705BrDfpKzI1EqqX55JgR8skIsRXz9niMSg&s=10",
   },
   {
     n: "Monkey Forest",
     a: "Tetebatu",
-    k: "forest",
     g: "B",
-    bg: "#d8e6c4",
+    image:
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSkeh6hWInqKk1cN16fOcxgE6TAjgUTvHP_Q4_ngEiiog&s=10",
   },
   {
     n: "Tetebatu Rice Fields",
     a: "Tetebatu",
-    k: "field",
     g: "B",
-    bg: "#e3eebc",
+    image: "assets/img/2.jpeg",
   },
   {
     n: "Pringgasela Weaving Village",
     a: "Pringgasela",
-    k: "weave",
     g: "B",
-    bg: "#f6dccf",
+    image:
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTpCstYaAHWYE_o-8cgCEZQd99Cl_hpXtNnvsFIlbn4oA&s=10",
   },
   {
     n: "Loyok Tourism Village",
     a: "Loyok",
-    k: "village",
     g: "B",
-    bg: "#f1e3c0",
+    image:
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR63hlTLh7z-8KGVnvdbiA0DlmB8NKAsesJD4O_IgatSQ&s=10",
   },
 ];
-const ART = {
-  beach:
-    '<circle cx="150" cy="52" r="20" fill="#f0b43c"/><rect y="104" width="200" height="50" fill="#2a9aa0"/><path d="M0 120q25-10 50 0t50 0 50 0 50 0" stroke="#fff" stroke-width="3" fill="none" opacity=".7"/><path d="M0 150q60-26 120-8t80-6v90H0Z" fill="#ecd19a"/><path d="M52 160V110" stroke="#7a5a35" stroke-width="5"/><path d="M52 110q-22-4-30 12M52 110q20-10 34 4M52 110q-4-20-22-20M52 110q10-18 28-14" stroke="#4f8f3e" stroke-width="5" fill="none" stroke-linecap="round"/>',
-  falls:
-    '<path d="M20 215V60q40-30 80-10t80-6V215Z" fill="#6b8f6a"/><path d="M92 54h26v110H92Z" fill="#e9f7f8"/><path d="M98 54v110M106 54v110M113 54v110" stroke="#bfe3e8" stroke-width="2"/><ellipse cx="105" cy="172" rx="52" ry="14" fill="#2a9aa0"/><ellipse cx="105" cy="168" rx="26" ry="6" fill="#e9f7f8" opacity=".8"/><circle cx="48" cy="170" r="9" fill="#8a9488"/><circle cx="160" cy="176" r="11" fill="#8a9488"/>',
-  island:
-    '<rect y="108" width="200" height="107" fill="#2a9aa0"/><path d="M0 130q25-8 50 0t50 0 50 0 50 0" stroke="#fff" stroke-width="3" fill="none" opacity=".6"/><ellipse cx="100" cy="132" rx="62" ry="16" fill="#f0dfb0"/><path d="M96 130V84" stroke="#7a5a35" stroke-width="5"/><path d="M96 84q-22-4-30 12M96 84q20-10 34 4M96 84q-4-20-22-20M96 84q10-18 28-14" stroke="#4f8f3e" stroke-width="5" fill="none" stroke-linecap="round"/><circle cx="160" cy="46" r="16" fill="#f0b43c"/>',
-  boat: '<rect y="112" width="200" height="103" fill="#3f86a8"/><path d="M0 132q25-8 50 0t50 0 50 0 50 0" stroke="#fff" stroke-width="3" fill="none" opacity=".6"/><path d="M52 122h96l-14 26H66Z" fill="#e2552e"/><path d="M100 122V62l34 50Z" fill="#fff"/><path d="M100 122V52" stroke="#23201c" stroke-width="3"/><circle cx="40" cy="48" r="16" fill="#f0b43c"/>',
-  forest:
-    '<path d="M0 170h200v45H0Z" fill="#6f9d4a"/><g fill="#3f7a3b"><circle cx="40" cy="110" r="38"/><circle cx="105" cy="94" r="46"/><circle cx="164" cy="112" r="36"/></g><g fill="#5b4631"><rect x="36" y="130" width="8" height="42"/><rect x="100" y="126" width="9" height="46"/><rect x="160" y="130" width="8" height="42"/></g><circle cx="132" cy="150" r="9" fill="#9a6b3e"/><circle cx="129" cy="146" r="4" fill="#d9b48a"/>',
-  field:
-    '<path d="M0 90q50-30 100-10t100-14V215H0Z" fill="#8bbd5a"/><path d="M0 120q60-20 110-4t90-8" stroke="#5e9a3e" stroke-width="10" fill="none"/><path d="M0 148q60-20 110-4t90-8" stroke="#6faa48" stroke-width="12" fill="none"/><path d="M0 178q60-20 110-4t90-8" stroke="#5e9a3e" stroke-width="14" fill="none"/><path d="M0 72l50-34 50 34 50-26 50 24V94H0Z" fill="#7d9a8c" opacity=".85"/>',
-  weave:
-    '<rect width="200" height="215" fill="#c8452a"/><g><rect y="30" width="200" height="22" fill="#0e6b73"/><rect y="88" width="200" height="22" fill="#f0b43c"/><rect y="146" width="200" height="22" fill="#0e6b73"/></g><g fill="#fbf1de"><path d="M20 41l10-8 10 8-10 8Zm40 0l10-8 10 8-10 8Zm40 0l10-8 10 8-10 8Zm40 0l10-8 10 8-10 8Zm40 0l10-8 10 8-10 8Z"/><path d="M20 99l10-8 10 8-10 8Zm40 0l10-8 10 8-10 8Zm40 0l10-8 10 8-10 8Zm40 0l10-8 10 8-10 8Zm40 0l10-8 10 8-10 8Z"/></g><path d="M0 70h200M0 128h200M0 186h200" stroke="#fbf1de" stroke-width="3" stroke-dasharray="6 6"/>',
-  village:
-    '<path d="M0 168h200v47H0Z" fill="#9bbf6a"/><g><path d="M20 130l32-34 32 34Z" fill="#b8883f"/><rect x="28" y="130" width="48" height="38" fill="#e8d3a2"/><rect x="45" y="144" width="14" height="24" fill="#7a5a35"/><path d="M104 120l38-40 38 40Z" fill="#b8883f"/><rect x="112" y="120" width="52" height="48" fill="#e8d3a2"/><rect x="132" y="138" width="16" height="30" fill="#7a5a35"/></g><path d="M176 168V130" stroke="#7a5a35" stroke-width="4"/><circle cx="176" cy="120" r="14" fill="#4f8f3e"/>',
-};
 const dstSel = document.getElementById("dst");
 dstSel.innerHTML =
   '<option value="">Choose a destination</option>' +
@@ -107,8 +435,11 @@ dstSel.innerHTML =
   )
     .map(
       (p) => `
- <article class="doc"><div class="ph" style="background:${p.bg}">
-  <svg viewBox="0 0 200 215" preserveAspectRatio="xMidYMid slice" aria-hidden="true">${ART[p.k]}</svg><span class="tag">${p.a}</span></div>
+ <article class="doc"><div class="ph">
+  <img src="${p.image}" alt="${p.n}" loading="lazy" decoding="async">
+  <span class="tag">${p.a}</span>
+  ${p.credit ? `<a class="photo-credit" href="${p.source}" target="_blank" rel="noopener noreferrer">${p.credit}</a>` : ""}
+ </div>
   <div><h3>${p.n}</h3></div>
   <div class="foot"><span>Lombok</span><button data-book data-dest="${p.n}">Ask about the route</button></div></article>`,
     )
@@ -132,6 +463,68 @@ progEl.innerHTML = LABELS.map(
   (l, i) =>
     `<button data-go="${i}"><small>${l[0]}</small><span>${l[1]}</span><div class="bar"><i></i></div></button>`,
 ).join("");
+translatePage(currentLang);
+const nav = document.querySelector(".nav");
+const menuToggle = document.getElementById("menuToggle");
+function updateMenuLabel(isOpen) {
+  const label = isOpen ? "Close navigation menu" : "Open navigation menu";
+  menuToggle.setAttribute("aria-label", label);
+  const attributes = ORIGINAL_ATTRIBUTES.get(menuToggle) || {};
+  attributes["aria-label"] = label;
+  ORIGINAL_ATTRIBUTES.set(menuToggle, attributes);
+}
+menuToggle.addEventListener("click", () => {
+  const isOpen = nav.classList.toggle("menu-open");
+  menuToggle.setAttribute("aria-expanded", String(isOpen));
+  updateMenuLabel(isOpen);
+  translatePage(currentLang);
+});
+document.getElementById("mobileAsk").addEventListener("click", () => {
+  nav.classList.remove("menu-open");
+  menuToggle.setAttribute("aria-expanded", "false");
+  updateMenuLabel(false);
+  translatePage(currentLang);
+});
+document.querySelectorAll("#primaryNav a").forEach((link) =>
+  link.addEventListener("click", () => {
+    nav.classList.remove("menu-open");
+    menuToggle.setAttribute("aria-expanded", "false");
+    updateMenuLabel(false);
+    translatePage(currentLang);
+  }),
+);
+document.querySelectorAll("[data-lang]").forEach((button) =>
+  button.addEventListener("click", () => {
+    if (button.dataset.lang === currentLang) return;
+    translatePage(button.dataset.lang);
+    if (!modal.hidden) renderModal();
+  }),
+);
+document.addEventListener("click", (event) => {
+  if (nav.classList.contains("menu-open") && !nav.contains(event.target)) {
+    nav.classList.remove("menu-open");
+    menuToggle.setAttribute("aria-expanded", "false");
+    updateMenuLabel(false);
+    translatePage(currentLang);
+  }
+});
+document.addEventListener("keydown", (event) => {
+  if (event.key === "Escape" && nav.classList.contains("menu-open")) {
+    nav.classList.remove("menu-open");
+    menuToggle.setAttribute("aria-expanded", "false");
+    updateMenuLabel(false);
+    menuToggle.focus();
+    translatePage(currentLang);
+  }
+});
+addEventListener("resize", () => {
+  if (innerWidth > 860 && nav.classList.contains("menu-open")) {
+    nav.classList.remove("menu-open");
+    menuToggle.setAttribute("aria-expanded", "false");
+    menuToggle.setAttribute("aria-label", "Open navigation menu");
+    translatePage(currentLang);
+  }
+});
 const progBtns = [...progEl.children],
   bars = progBtns.map((b) => b.querySelector("i"));
 const stepEls = [...document.querySelectorAll(".step")];
@@ -196,6 +589,9 @@ function closeModal() {
   lastFocus && lastFocus.focus && lastFocus.focus();
 }
 function msg() {
+  if (currentLang === "id") {
+    return `Halo MSDriver, saya ingin menanyakan ketersediaan dan tarif.\nLayanan: ${translated(st.svc, "id")}\nTujuan / rute: ${st.dest ? translated(st.dest, "id") : "(akan saya jelaskan)"}\nTanggal: ${st.date}\nJam jemput: ${st.time}\nJumlah orang: ${st.pax}\nDurasi sewa: ${translated(st.dur, "id")}\nMohon kirim tarif beserta rincian termasuk/tidak termasuk (BBM, tol, parkir, waktu tambahan). Terima kasih.`;
+  }
   return `Hello MSDriver, I would like to ask about availability and rates.\nService: ${st.svc}\nDestination / route: ${st.dest || "(I will explain it)"}\nDate: ${st.date}\nPickup time: ${st.time}\nNumber of people: ${st.pax}\nRental duration: ${st.dur}\nPlease send the rate with inclusions/exclusions (fuel, tolls, parking, overtime). Thank you.`;
 }
 const esc = (s) =>
@@ -219,7 +615,7 @@ function renderModal() {
       <label for="f-date">Date<input id="f-date" type="date" data-f="date" value="${st.date}"></label>
       <label for="f-time">Pickup time<input id="f-time" type="time" data-f="time" value="${st.time.replace(".", ":")}"></label>
       <label for="f-pax">Number of people<input id="f-pax" type="number" min="1" max="20" data-f="pax" value="${st.pax}"></label>
-      <label for="f-dur">Rental duration<select id="f-dur" data-f="dur">${["Half day", "Full day", "2 days", "3 days or more"].map((d) => `<option ${d === st.dur ? "selected" : ""}>${d}</option>`).join("")}</select></label>
+      <label for="f-dur">Rental duration<select id="f-dur" data-f="dur">${["Half day", "Full day", "2 days", "3 days or more"].map((d) => `<option value="${d}" ${d === st.dur ? "selected" : ""}>${d}</option>`).join("")}</select></label>
     </div>
     <div class="acts"><button class="pill" data-prev>← Back</button><button class="pill dark" data-next>Continue →</button></div>`;
   } else {
@@ -228,12 +624,13 @@ function renderModal() {
     <p id="cp" style="margin:0;font-size:12.5px;color:var(--coral);min-height:18px" aria-live="polite">${st.copied ? "Message copied." : ""}</p>
     <div class="acts"><button class="pill" data-prev>← Back</button><span style="display:flex;gap:8px;flex-wrap:wrap"><button class="pill dark" data-copy>Copy message</button><a class="pill or" href="https://wa.me/${WA}?text=${encodeURIComponent(msg())}" target="_blank" rel="noopener">Open WhatsApp ↗</a></span></div>`;
   }
+  translatePage(currentLang);
 }
 function copyMsg() {
   const done = () => {
       st.copied = true;
       const c = document.getElementById("cp");
-      if (c) c.textContent = "Message copied.";
+      if (c) c.textContent = translated("Message copied.", currentLang);
     },
     fb = () => {
       const r = document.createRange();
@@ -242,7 +639,11 @@ function copyMsg() {
       s.removeAllRanges();
       s.addRange(r);
       const c = document.getElementById("cp");
-      if (c) c.textContent = "Text selected. Copy it using your device.";
+      if (c)
+        c.textContent = translated(
+          "Text selected. Copy it using your device.",
+          currentLang,
+        );
     };
   try {
     navigator.clipboard.writeText(msg()).then(done, fb);
@@ -363,6 +764,7 @@ function startScene() {
   const sph = (p, r, c, x, y, z) =>
     add(p, new THREE.SphereGeometry(r, 20, 14), c, x, y, z);
 
+  const sceneTextures = [];
   function cv(w, h, fn) {
     const c = document.createElement("canvas");
     c.width = w;
@@ -371,8 +773,20 @@ function startScene() {
     fn(g, w, h);
     const t = new THREE.CanvasTexture(c);
     t.anisotropy = 8;
+    sceneTextures.push({ canvas: c, draw: fn, texture: t });
     return t;
   }
+  function redrawSceneTextures() {
+    sceneTextures.forEach(({ canvas, draw, texture }) => {
+      const g = canvas.getContext("2d");
+      g.setTransform(1, 0, 0, 1, 0, 0);
+      g.setLineDash([]);
+      g.clearRect(0, 0, canvas.width, canvas.height);
+      draw(g, canvas.width, canvas.height);
+      texture.needsUpdate = true;
+    });
+  }
+  addEventListener("msdriver-language-change", redrawSceneTextures);
   function rr(g, x, y, w, h, r) {
     g.beginPath();
     g.moveTo(x + r, y);
@@ -394,7 +808,11 @@ function startScene() {
       lines.forEach((l) => {
         g.font = l.font || font;
         g.fillStyle = l.fg || fg;
-        g.fillText(l.t, align === "center" ? w / 2 : (l.x ?? 24), l.y);
+        g.fillText(
+          typeof l.t === "function" ? l.t() : l.t,
+          align === "center" ? w / 2 : (l.x ?? 24),
+          l.y,
+        );
       });
     });
   }
@@ -424,7 +842,8 @@ function startScene() {
       g.font = "700 30px " + FB;
       g.textAlign = "center";
       g.textBaseline = "middle";
-      g.fillText(text, w / 2 - 4, h / 2 - 6);
+      const label = Array.isArray(text) ? sceneText(text[0], text[1]) : text;
+      g.fillText(label, w / 2 - 4, h / 2 - 6);
     });
   }
   const floaters = [];
@@ -446,15 +865,16 @@ function startScene() {
       g.fillText("MSDriver & Tour", 22, 48);
       let y = 118;
       msgs.forEach((m) => {
+        const message = m.length > 2 ? sceneText(m[1], m[2]) : m[1];
         g.font = "600 22px " + FB;
-        const tw = Math.min(240, g.measureText(m[1]).width + 30);
+        const tw = Math.min(240, g.measureText(message).width + 30);
         g.fillStyle = m[0] === "r" ? "#d9f2d0" : "#fff";
         rr(g, m[0] === "r" ? w - tw - 16 : 16, y, tw, 56, 16);
         g.fill();
         g.fillStyle = "#0c3a40";
         g.textAlign = "left";
         g.fillText(
-          m[1].length > 15 ? m[1].slice(0, 14) + "…" : m[1],
+          message.length > 15 ? message.slice(0, 14) + "…" : message,
           (m[0] === "r" ? w - tw - 16 : 16) + 14,
           y + 29,
         );
@@ -744,7 +1164,13 @@ function startScene() {
     box(p, 0.3, 0.25, d, C.coral, hx, 0, 0);
     if (label) {
       const t = tex(
-        [{ t: label, y: 40 }],
+        [
+          {
+            t: () =>
+              Array.isArray(label) ? sceneText(label[0], label[1]) : label,
+            y: 40,
+          },
+        ],
         512,
         80,
         "#0e6b73",
@@ -810,7 +1236,7 @@ function startScene() {
     sign(
       g,
       tex(
-        [{ t: "HOTEL", y: 44, x: 128 }],
+        [{ t: sceneText("HOTEL", "HOTEL"), y: 44, x: 128 }],
         256,
         88,
         "#e2552e",
@@ -833,13 +1259,22 @@ function startScene() {
     [
       ["Google Maps", 6.5, 6.4, -2.2, "#ffffff", "#0c3a40"],
       ["Website", -3, 7.2, -4.2, "#ffffff", "#0c3a40"],
-      ["Media sosial", 12.5, 7, -6.6, "#e2552e", "#ffffff"],
-      ["Rekomendasi hotel / teman", -12, 10.4, -3, "#0e6b73", "#ffffff"],
+      [["Social media", "Media sosial"], 12.5, 7, -6.6, "#e2552e", "#ffffff"],
+      [
+        ["Hotel / friend recommendation", "Rekomendasi hotel / teman"],
+        -12,
+        10.4,
+        -3,
+        "#0e6b73",
+        "#ffffff",
+      ],
     ].forEach((b) => {
+      const label = Array.isArray(b[0]) ? b[0] : [b[0], b[0]];
+      const wide = Math.max(label[0].length, label[1].length) > 14;
       const s = sign(
         g,
-        bubble(b[0], b[4], b[5], b[0].length > 14 ? 560 : 360, 110),
-        b[0].length > 14 ? 5.6 : 3.6,
+        bubble(label, b[4], b[5], wide ? 560 : 360, 110),
+        wide ? 5.6 : 3.6,
         1.1,
         b[1],
         b[2],
@@ -864,7 +1299,7 @@ function startScene() {
   /* S1 kontak awal */
   (function () {
     const g = stations[1];
-    room(g, 22, 18, "INITIAL CONTACT");
+    room(g, 22, 18, ["INITIAL CONTACT", "KONTAK AWAL"]);
     phone(
       g,
       5,
@@ -873,15 +1308,29 @@ function startScene() {
       1.5,
       0.2,
       phoneTex([
-        ["l", "Hi, is a driver available?"],
-        ["r", "Yes"],
-        ["l", "Please send the rate"],
+        ["l", "Hi, is a driver available?", "Halo, ada driver?"],
+        ["r", "Yes", "Ada, Kak"],
+        ["l", "Please send the rate", "Tolong info tarifnya"],
       ]),
     );
     [
-      ["Any cars tomorrow?", "#ffffff", "#0c3a40", 1.5, 5.8, -1.5],
-      ["What is the rate?", "#ffffff", "#0c3a40", 8.2, 6.4, -3.5],
-      ["Yes, available!", "#d9f2d0", "#0c3a40", -1.5, 7.2, -6.5],
+      [
+        ["Any cars tomorrow?", "Ada mobil besok?"],
+        "#ffffff",
+        "#0c3a40",
+        1.5,
+        5.8,
+        -1.5,
+      ],
+      [
+        ["What is the rate?", "Berapa tarifnya?"],
+        "#ffffff",
+        "#0c3a40",
+        8.2,
+        6.4,
+        -3.5,
+      ],
+      [["Yes, available!", "Ada, Kak!"], "#d9f2d0", "#0c3a40", -1.5, 7.2, -6.5],
     ].forEach((b) => {
       const s = sign(
         g,
@@ -904,7 +1353,7 @@ function startScene() {
       -4.2,
       0.32,
       (Math.PI / 2) * 0 + 0.2,
-      phoneTex([["l", "Hello"]]),
+      phoneTex([["l", "Hello", "Halo"]]),
     );
     for (let i = 0; i < 3; i++) chair(g, -8 + i * 1.9, 6.2, Math.PI, C.teal2);
     person(g, -6.1, 5.6, { sit: true, shirt: 0x7a6a5f, ry: Math.PI });
@@ -917,7 +1366,7 @@ function startScene() {
   /* S2 detail kebutuhan */
   (function () {
     const g = stations[2];
-    room(g, 22, 18, "TRIP DETAILS");
+    room(g, 22, 18, ["TRIP DETAILS", "DETAIL PERJALANAN"]);
     const bt = cv(560, 420, (c, w, h) => {
       c.fillStyle = "#fffdf6";
       c.fillRect(0, 0, w, h);
@@ -926,13 +1375,17 @@ function startScene() {
       c.fillStyle = "#fff";
       c.font = "700 36px " + F;
       c.textBaseline = "middle";
-      c.fillText("Details we need", 24, 40);
+      c.fillText(
+        sceneText("Details we need", "Detail yang kami tanyakan"),
+        24,
+        40,
+      );
       [
-        "Date",
-        "Pickup time",
-        "Route / destination",
-        "Number of people",
-        "Rental duration",
+        sceneText("Date", "Tanggal"),
+        sceneText("Pickup time", "Jam jemput"),
+        sceneText("Route / destination", "Rute / tujuan"),
+        sceneText("Number of people", "Jumlah orang"),
+        sceneText("Rental duration", "Durasi sewa"),
       ].forEach((t, i) => {
         const y = 118 + i * 60;
         c.strokeStyle = "#e2552e";
@@ -1010,7 +1463,7 @@ function startScene() {
   /* S3 penawaran tarif */
   (function () {
     const g = stations[3];
-    room(g, 22, 18, "RATES & QUOTE");
+    room(g, 22, 18, ["RATES & QUOTE", "TARIF & PENAWARAN"]);
     const pt = cv(620, 440, (c, w, h) => {
       c.fillStyle = "#fffdf6";
       c.fillRect(0, 0, w, h);
@@ -1019,18 +1472,34 @@ function startScene() {
       c.fillStyle = "#fff";
       c.font = "700 40px " + F;
       c.textBaseline = "middle";
-      c.fillText("RATE SHEET", 26, 44);
+      c.fillText(sceneText("RATE SHEET", "DAFTAR TARIF"), 26, 44);
       c.fillStyle = "#0c3a40";
       c.font = "700 60px " + F;
       c.fillText("US$30 – 100", 26, 150);
       c.fillStyle = "#58696b";
       c.font = "500 26px " + FB;
-      c.fillText("depending on route & duration", 28, 196);
+      c.fillText(
+        sceneText("depending on route & duration", "tergantung rute & durasi"),
+        28,
+        196,
+      );
       c.fillStyle = "#0c3a40";
       c.font = "700 30px " + F;
-      c.fillText("Inclusions / exclusions:", 28, 256);
+      c.fillText(
+        sceneText(
+          "Inclusions / exclusions:",
+          "Rincian termasuk / tidak termasuk:",
+        ),
+        28,
+        256,
+      );
       c.font = "600 30px " + FB;
-      ["BBM", "Tol", "Parkir", "Overtime"].forEach((t, i) => {
+      [
+        sceneText("Fuel", "BBM"),
+        sceneText("Tolls", "Tol"),
+        sceneText("Parking", "Parkir"),
+        sceneText("Overtime", "Waktu tambahan"),
+      ].forEach((t, i) => {
         const x = 28 + (i % 2) * 290,
           y = 310 + Math.floor(i / 2) * 58;
         c.fillStyle = "#0e6b73";
@@ -1106,7 +1575,7 @@ function startScene() {
   /* S4 negosiasi & deal */
   (function () {
     const g = stations[4];
-    room(g, 22, 18, "DEAL & BOOKING");
+    room(g, 22, 18, ["DEAL & BOOKING", "KESEPAKATAN & PEMESANAN"]);
     box(g, 6, 0.25, 3, C.wood, 0, 1.4, -3.5);
     [
       [-2.6, -1.2],
@@ -1139,8 +1608,17 @@ function startScene() {
       cal,
       tex(
         [
-          { t: "JADWAL", y: 36, x: 128 },
-          { t: "TERKUNCI", y: 92, x: 128, fg: "#0e6b73" },
+          {
+            t: () => sceneText("SCHEDULE", "JADWAL"),
+            y: 36,
+            x: 128,
+          },
+          {
+            t: () => sceneText("CONFIRMED", "TERKUNCI"),
+            y: 92,
+            x: 128,
+            fg: "#0e6b73",
+          },
         ],
         256,
         130,
@@ -1164,7 +1642,7 @@ function startScene() {
     box(cal, 1, 0.8, 0.3, C.gold, 0, 0.45, 0.12);
     const sb = sign(
       g,
-      bubble("Deal!", "#d9f2d0", "#0c3a40", 300, 110),
+      bubble(["Deal!", "Sepakat!"], "#d9f2d0", "#0c3a40", 300, 110),
       3,
       1.1,
       -3.5,
@@ -1175,7 +1653,13 @@ function startScene() {
     floatIt(sb, 0.3, 1.3);
     const sb2 = sign(
       g,
-      bubble("DP / bayar nanti", "#ffffff", "#0c3a40", 460, 110),
+      bubble(
+        ["Deposit / pay later", "DP / bayar nanti"],
+        "#ffffff",
+        "#0c3a40",
+        460,
+        110,
+      ),
       4.6,
       1.1,
       5.6,
@@ -1192,8 +1676,8 @@ function startScene() {
       0.9,
       0.5,
       phoneTex([
-        ["r", "Please book it"],
-        ["l", "Ready, confirmed"],
+        ["r", "Please book it", "Booking ya"],
+        ["l", "Ready, confirmed", "Siap, dikunci"],
       ]),
     );
     plant(g, 9.4, -6.8);
@@ -1205,7 +1689,7 @@ function startScene() {
   /* S5 konfirmasi H-1 */
   (function () {
     const g = stations[5];
-    room(g, 22, 18, "ONE-DAY CONFIRMATION");
+    room(g, 22, 18, ["ONE-DAY CONFIRMATION", "KONFIRMASI H-1"]);
     van(g, 1, -4.2, 0, C.white, "DR 0000 XX");
     const pb = cv(620, 230, (c, w, h) => {
       c.fillStyle = "#fffdf6";
@@ -1215,10 +1699,18 @@ function startScene() {
       c.fillStyle = "#fff";
       c.font = "700 34px " + F;
       c.textBaseline = "middle";
-      c.fillText("Tomorrow's pickup details", 24, 38);
+      c.fillText(
+        sceneText("Tomorrow's pickup details", "Info jemputan besok"),
+        24,
+        38,
+      );
       c.fillStyle = "#0c3a40";
       c.font = "700 30px " + FB;
-      ["Plate number", "Vehicle type", "Driver contact"].forEach((t, i) => {
+      [
+        sceneText("Plate number", "Plat nomor"),
+        sceneText("Vehicle type", "Jenis mobil"),
+        sceneText("Driver contact", "Kontak driver"),
+      ].forEach((t, i) => {
         c.fillText("✓ " + t, 24 + (i % 2) * 300, 110 + Math.floor(i / 2) * 58);
       });
     });
@@ -1232,14 +1724,20 @@ function startScene() {
       1.4,
       0.4,
       phoneTex([
-        ["l", "Tomorrow at 07.30"],
-        ["l", "Plate DR 0000 XX"],
-        ["r", "Ready, thank you"],
+        ["l", "Tomorrow at 07.30", "Besok 07.30 ya"],
+        ["l", "Plate DR 0000 XX", "Plat DR 0000 XX"],
+        ["r", "Ready, thank you", "Siap, terima kasih"],
       ]),
     );
     const s1 = sign(
       g,
-      bubble("Confirmed one day before", "#e2552e", "#ffffff", 480, 110),
+      bubble(
+        ["Confirmed one day before", "Konfirmasi H-1"],
+        "#e2552e",
+        "#ffffff",
+        480,
+        110,
+      ),
       4.8,
       1.1,
       -2,
@@ -1267,7 +1765,13 @@ function startScene() {
     sign(
       g,
       tex(
-        [{ t: "HOTEL LOBBY", y: 44, x: 128 }],
+        [
+          {
+            t: () => sceneText("HOTEL LOBBY", "LOBI HOTEL"),
+            y: 44,
+            x: 128,
+          },
+        ],
         256,
         88,
         "#e2552e",
@@ -1296,9 +1800,13 @@ function startScene() {
       g,
       tex(
         [
-          { t: "Driver standby", y: 44, x: 200 },
           {
-            t: "15–30 menit lebih awal",
+            t: () => sceneText("Driver on standby", "Driver standby"),
+            y: 44,
+            x: 200,
+          },
+          {
+            t: () => sceneText("15–30 minutes early", "15–30 menit lebih awal"),
             y: 96,
             x: 200,
             font: "600 30px " + FB,
@@ -1361,7 +1869,17 @@ function startScene() {
     sign(
       bd,
       tex(
-        [{ t: "Leave a review of your trip", y: 34, x: 256 }],
+        [
+          {
+            t: () =>
+              sceneText(
+                "Leave a review of your trip",
+                "Beri ulasan perjalanan Anda",
+              ),
+            y: 34,
+            x: 256,
+          },
+        ],
         512,
         70,
         null,
@@ -1379,7 +1897,7 @@ function startScene() {
     floatIt(gm, 0.5, 1.4);
     const s1 = sign(
       g,
-      bubble("Terima kasih!", "#ffffff", "#0c3a40", 380, 110),
+      bubble(["Thank you!", "Terima kasih!"], "#ffffff", "#0c3a40", 380, 110),
       3.8,
       1.1,
       -1,
@@ -1641,3 +2159,26 @@ function startScene() {
 )
   .catch(() => {})
   .then(startScene);
+
+if (typeof window.ScrollReveal === "function") {
+  const reduceMotion = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const reveal = window.ScrollReveal({
+    distance: reduceMotion ? "0px" : "24px",
+    duration: reduceMotion ? 0 : 700,
+    easing: "cubic-bezier(0.5, 0, 0, 1)",
+    origin: "bottom",
+    reset: false,
+  });
+  reveal.reveal(".blk .sec-h, #kontak .cta", {
+    delay: reduceMotion ? 0 : 80,
+  });
+  reveal.reveal(
+    "#destinasi .grp, #destinasi .doc, #tarif .plan, #kenapa .q, #kenapa .big, #ulasan .review, #galeri .gallery-item, #kontak .contact > div, #kontak .fine",
+    {
+      delay: reduceMotion ? 0 : 100,
+      interval: reduceMotion ? 0 : 90,
+    },
+  );
+} else {
+  console.warn("ScrollReveal failed to load; scroll animations are disabled.");
+}

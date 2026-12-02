@@ -49,15 +49,40 @@
       <a class="logo" href="#top" aria-label="MSDriver and Tour, home"
         ><b>MSDriver<i>&amp;</i>Tour</b><small>Guide Destination</small></a
       >
-      <ul>
+      <button
+        class="menu-toggle"
+        id="menuToggle"
+        type="button"
+        aria-label="Open navigation menu"
+        aria-expanded="false"
+        aria-controls="primaryNav"
+      >
+        <span></span><span></span><span></span>
+      </button>
+      <ul id="primaryNav">
         <li><a href="#destinasi">Destinations</a></li>
         <li><a href="#tarif">Services &amp; Rates</a></li>
         <li><a href="#kenapa">Why Us</a></li>
         <li><a href="#ulasan">Reviews</a></li>
         <li><a href="#galeri">Gallery</a></li>
         <li><a href="#kontak">Contact</a></li>
+        <li class="mobile-language">
+          <div class="lang-toggle" role="group" aria-label="Choose language">
+            <button type="button" data-lang="en" aria-pressed="true">EN</button>
+            <button type="button" data-lang="id" aria-pressed="false">ID</button>
+          </div>
+        </li>
+        <li class="mobile-ask">
+          <button class="pill dark" id="mobileAsk" type="button" data-book>
+            Ask for a Rate <span aria-hidden="true">→</span>
+          </button>
+        </li>
       </ul>
       <div class="r">
+        <div class="lang-toggle" role="group" aria-label="Choose language">
+          <button type="button" data-lang="en" aria-pressed="true">EN</button>
+          <button type="button" data-lang="id" aria-pressed="false">ID</button>
+        </div>
         <button class="pill dark" data-book>
           Ask for a Rate <span aria-hidden="true">→</span>
         </button>
@@ -203,7 +228,7 @@
                 </div>
                 <div style="grid-column: 1/-1">
                   <small>DRIVER CONTACT</small
-                  ><strong>Driver name &amp; number</strong>
+                  ><strong>Mahsan &amp; +62 818-0369-4277</strong>
                 </div>
               </div>
             </div>
@@ -590,7 +615,7 @@
             <h3>Links</h3>
             <p>
               <a
-                href="https://wisatatetebatu.com/"
+                href="https://jadesta.kemenpar.go.id/desa/tetebatu"
                 target="_blank"
                 rel="noopener"
                 >Tetebatu Tourism ↗</a
@@ -598,10 +623,10 @@
             </p>
             <p>
               <a
-                href="https://portal-desa-tetebatu.lovestoblog.com/"
+                href="https://www.nirvanatetebaturesort.com/"
                 target="_blank"
                 rel="noopener"
-                >Tetebatu Village Portal ↗</a
+                >Nirvana Hotel ↗</a
               >
             </p>
           </div>
@@ -628,6 +653,7 @@
     </div>
 
     <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://unpkg.com/scrollreveal@4.0.9/dist/scrollreveal.min.js"></script>
     <script src="js/script.js"></script>
   </body>
 </html>
