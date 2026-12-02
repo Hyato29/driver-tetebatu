@@ -62,8 +62,8 @@ const EN_ID = {
   "Step 4 · Quote": "Langkah 4 · Penawaran",
   "Clear Rates,": "Tarif jelas,",
   "With Written Details.": "dengan rincian tertulis.",
-  "You receive the rate with inclusions and exclusions clearly listed. Our rates start at US$30 and reach US$100, depending on the route and duration.":
-    "Anda menerima tarif beserta rincian yang termasuk dan tidak termasuk. Tarif kami mulai dari US$30 hingga US$100, tergantung rute dan durasi.",
+  "You receive the rate with inclusions and exclusions clearly listed. Listed route rates range from Rp500,000 to Rp900,000. See each destination for its listed price.":
+    "Anda menerima tarif beserta rincian yang termasuk dan tidak termasuk. Tarif rute berkisar Rp500.000 hingga Rp900.000. Lihat harga pada setiap tujuan.",
   "Details we send": "Rincian yang kami kirim",
   Fuel: "BBM",
   Listed: "Dirinci",
@@ -124,14 +124,13 @@ const EN_ID = {
   Send: "Kirim",
   "Where to Go?": "Mau ke mana?",
   "We will take you.": "Kami siap mengantar.",
-  "Popular destinations travelers often request. Choose one or create your own route.":
-    "Destinasi favorit yang sering dipesan. Pilih salah satu atau tentukan rute Anda sendiri.",
-  "Driver services": "Layanan driver",
-  "Tours & guides in Tetebatu": "Tur & pemandu di Tetebatu",
+  "Route rates for the destinations and ports shown below.":
+    "Tarif rute untuk destinasi dan pelabuhan yang tercantum di bawah.",
+  "Driver services & rates": "Layanan driver & tarif",
   "Clear Rates": "Tarif Jelas",
   "Before You Commit.": "Sebelum Sepakat.",
-  "Rates range from US$30 to US$100, depending on route and duration. Fuel, tolls, parking, and overtime are always listed in the quote.":
-    "Tarif berkisar US$30 hingga US$100, tergantung rute dan durasi. BBM, tol, parkir, dan waktu tambahan selalu dirinci dalam penawaran.",
+  "Route rates range from Rp 500.000 to Rp 900.000, depending on the destination.":
+    "Tarif rute berkisar Rp 500.000 hingga Rp 900.000, tergantung tujuan.",
   Driver: "Driver",
   "Car + Driver": "Mobil + Driver",
   "Explore Lombok on your own schedule.":
@@ -247,16 +246,19 @@ const EN_ID = {
   Choose: "Pilih",
   "Ask about the route": "Tanya rute",
   "Choose a destination": "Pilih tujuan",
-  "Benang Kelambu": "Air Terjun Benang Kelambu",
-  "Monkey Forest": "Hutan Monyet",
-  "Bangsal Harbor": "Pelabuhan Bangsal",
-  "Sarang Walet Waterfall": "Air Terjun Sarang Walet",
-  "Durian Indah Waterfall": "Air Terjun Durian Indah",
-  "Tetebatu Rice Fields": "Sawah Tetebatu",
-  "Pringgasela Weaving Village": "Desa Tenun Pringgasela",
-  "Loyok Tourism Village": "Desa Wisata Loyok",
-  "Pantai Selong Belanak": "Pantai Selong Belanak",
-  "Air Terjun Sendang Gile": "Air Terjun Sendang Gile",
+  "Bangsal Port": "Pelabuhan Bangsal",
+  Senggigi: "Senggigi",
+  Mataram: "Mataram",
+  Airport: "Bandara",
+  "Kuta Lombok": "Kuta Lombok",
+  "Selong Belanak": "Selong Belanak",
+  Sekotong: "Sekotong",
+  "Tembowong Port": "Pelabuhan Tembowong",
+  "Kepo / Kores Port": "Pelabuhan Kepo / Kores",
+  "Kayangan Port": "Pelabuhan Kayangan",
+  "Lembar Port": "Pelabuhan Lembar",
+  Sembalun: "Sembalun",
+  Senaru: "Senaru",
 };
 let currentLang = "en";
 const ORIGINAL_TEXT = new WeakMap();
@@ -324,127 +326,111 @@ const SERVICES = [
 ];
 const PLACES = [
   {
-    n: "Benang Kelambu",
-    a: "Aik Berik",
-    g: "A",
+    n: "Bangsal Port",
+    price: 700000,
     image:
-      "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Lombok_-_Benang_Kelambu_Waterfall.jpg/1280px-Lombok_-_Benang_Kelambu_Waterfall.jpg",
-    credit: "P. Hughes · CC BY 4.0",
-    source:
-      "https://commons.wikimedia.org/wiki/File:Lombok_-_Benang_Kelambu_Waterfall.jpg",
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Sunset_di_pelabuhan_bangsal.jpg/1280px-Sunset_di_pelabuhan_bangsal.jpg",
+    source: "https://commons.wikimedia.org/wiki/File:Sunset_di_pelabuhan_bangsal.jpg",
   },
   {
-    n: "Pantai Selong Belanak",
-    a: "Selong Belanak",
-    g: "A",
+    n: "Senggigi",
+    price: 600000,
     image:
-      "https://upload.wikimedia.org/wikipedia/commons/d/d1/Selong_belanak_beach%2C_Lombok_Island.jpg",
-    credit: "Kaniasar23 · CC BY-SA 4.0",
-    source:
-      "https://commons.wikimedia.org/wiki/File:Selong_belanak_beach,_Lombok_Island.jpg",
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRgjLRWaaYdtX2yY_VrX8HXQXyX2Ey47vdlOWx8tQPKnA&s=10",
   },
   {
-    n: "Air Terjun Sendang Gile",
-    a: "Senaru",
-    g: "A",
+    n: "Mataram",
+    price: 500000,
     image:
-      "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Air_Terjun_Sendang_Gile.jpg/1280px-Air_Terjun_Sendang_Gile.jpg",
-    credit: "Cath1406 · CC BY-SA 4.0",
-    source:
-      "https://commons.wikimedia.org/wiki/File:Air_Terjun_Sendang_Gile.jpg",
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRoAfFfQmigNJ0jZfxxpbLkIrUlgJoptzsniujqCluk2g&s=10",
   },
   {
-    n: "Gili Kondo",
-    a: "Sambelia",
-    g: "A",
+    n: "Airport",
+    price: 500000,
     image:
-      "https://upload.wikimedia.org/wikipedia/commons/8/81/GILI_KONDO_-_EAST_LOMBOK.jpg",
-    credit: "LOMBOK RISE · CC BY-SA 3.0",
-    source:
-      "https://commons.wikimedia.org/wiki/File:GILI_KONDO_-_EAST_LOMBOK.jpg",
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR1XbNVwo-mBjkzCaS2h3WzUrDPZRhKS4uD6-CUepsHHA&s=10",
+  },
+  {
+    n: "Kuta Lombok",
+    price: 600000,
+    image:
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSBjiw2TQ3nZJFM7zYwaVgadTmcDoOhUNF_Ef8UymCHDA&s=10",
+  },
+  {
+    n: "Selong Belanak",
+    price: 650000,
+    image:
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTdEOsDtQXJ7HzuUrsl-ljJAtyr37XW0bb_lLYla3_7aw&s=10",
   },
   {
     n: "Sekotong",
-    a: "Sekotong",
-    g: "A",
+    price: 800000,
     image:
-      "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/T-shaped_Groin_in_West_Sekotong%2C_Lombok%2C_Indonesia.jpg/1280px-T-shaped_Groin_in_West_Sekotong%2C_Lombok%2C_Indonesia.jpg",
-    credit: "Naufal Farras · CC BY-SA 4.0",
-    source:
-      "https://commons.wikimedia.org/wiki/File:T-shaped_Groin_in_West_Sekotong,_Lombok,_Indonesia.jpg",
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSAdvLwb9-HqSs-NQ_g_Acocad9hn66AlRM0od-TnrLDw&s=10",
   },
   {
-    n: "Bangsal Harbor",
-    a: "Bangsal",
-    g: "A",
+    n: "Tembowong Port",
+    price: 850000,
     image:
-      "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Sunset_di_pelabuhan_bangsal.jpg/1280px-Sunset_di_pelabuhan_bangsal.jpg",
-    credit: "Akhdanmp · CC BY-SA 4.0",
-    source:
-      "https://commons.wikimedia.org/wiki/File:Sunset_di_pelabuhan_bangsal.jpg",
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRs12iKjqmtfgU7lh9gNVFhlDLT4GTO9V3TMVH8-Ezrvw&s=10",
   },
   {
-    n: "Sarang Walet Waterfall",
-    a: "Tetebatu",
-    g: "B",
+    n: "Kepo / Kores Port",
+    price: 900000,
     image:
-      "https://suarantb.com/wp-content/uploads/2024/07/rus-musim-liburan.jpg",
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRzHwinHnNXjGPn3wnGWotys85ULjQ92ESZNwMSUNfHYw&s=10",
   },
   {
-    n: "Durian Indah Waterfall",
-    a: "Tetebatu",
-    g: "B",
+    n: "Kayangan Port",
+    price: 500000,
     image:
-      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQuHULfT60705BrDfpKzI1EqqX55JgR8skIsRXz9niMSg&s=10",
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRsva_QPhEx2I7E2FBUVcyYydhEWzZuEWUes3uD8P-bNg&s=10",
   },
   {
-    n: "Monkey Forest",
-    a: "Tetebatu",
-    g: "B",
+    n: "Lembar Port",
+    price: 600000,
     image:
-      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSkeh6hWInqKk1cN16fOcxgE6TAjgUTvHP_Q4_ngEiiog&s=10",
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRg29gJ1klPVGdEZzDE4Di52BLrKr1PcZzXMr7NSUEgCQ&s=10",
   },
   {
-    n: "Tetebatu Rice Fields",
-    a: "Tetebatu",
-    g: "B",
-    image: "assets/img/2.jpeg",
+    n: "Sembalun",
+    price: 650000,
+    image:
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTynnF5NuN5ldOLpjJuEDiHcCE8x1I9Fkd-T0eSnth7dw&s=10",
   },
   {
-    n: "Pringgasela Weaving Village",
-    a: "Pringgasela",
-    g: "B",
+    n: "Senaru",
+    price: 850000,
     image:
-      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTpCstYaAHWYE_o-8cgCEZQd99Cl_hpXtNnvsFIlbn4oA&s=10",
-  },
-  {
-    n: "Loyok Tourism Village",
-    a: "Loyok",
-    g: "B",
-    image:
-      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR63hlTLh7z-8KGVnvdbiA0DlmB8NKAsesJD4O_IgatSQ&s=10",
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZtJYjcxWyYpRBlJkdF4lYOSxfiy7rjcRD69T_e1FoOQ&s=10",
   },
 ];
 const dstSel = document.getElementById("dst");
 dstSel.innerHTML =
   '<option value="">Choose a destination</option>' +
   PLACES.map((p) => `<option value="${p.n}">${p.n}</option>`).join("");
-["A", "B"].forEach((gk) => {
-  document.getElementById("docs" + gk).innerHTML = PLACES.filter(
-    (p) => p.g === gk,
-  )
-    .map(
-      (p) => `
- <article class="doc"><div class="ph">
-  <img src="${p.image}" alt="${p.n}" loading="lazy" decoding="async">
-  <span class="tag">${p.a}</span>
-  ${p.credit ? `<a class="photo-credit" href="${p.source}" target="_blank" rel="noopener noreferrer">${p.credit}</a>` : ""}
- </div>
+const formatRupiah = (amount) =>
+  `Rp ${new Intl.NumberFormat("id-ID").format(amount)}`;
+document.getElementById("docsA").innerHTML = PLACES.map(
+  (p) => `
+ <article class="doc">
+  ${
+    p.image
+      ? `<div class="ph">
+    <img src="${p.image}" alt="${p.n}" loading="lazy" decoding="async">
+    ${
+      p.credit
+        ? `<a class="photo-credit" href="${p.source}" target="_blank" rel="noopener noreferrer">${p.credit}</a>`
+        : ""
+    }
+   </div>`
+      : ""
+  }
   <div><h3>${p.n}</h3></div>
-  <div class="foot"><span>Lombok</span><button data-book data-dest="${p.n}">Ask about the route</button></div></article>`,
-    )
-    .join("");
-});
+  <strong class="route-rate">${formatRupiah(p.price)}</strong>
+  <div class="foot"><span>Lombok</span><button data-book data-dest="${p.n}">Ask about the route</button></div>
+ </article>`,
+).join("");
 
 /* ---------- progress nav ---------- */
 const LABELS = [
@@ -1475,11 +1461,11 @@ function startScene() {
       c.fillText(sceneText("RATE SHEET", "DAFTAR TARIF"), 26, 44);
       c.fillStyle = "#0c3a40";
       c.font = "700 60px " + F;
-      c.fillText("US$30 – 100", 26, 150);
+      c.fillText("Rp500K–900K", 26, 150);
       c.fillStyle = "#58696b";
       c.font = "500 26px " + FB;
       c.fillText(
-        sceneText("depending on route & duration", "tergantung rute & durasi"),
+        sceneText("depending on destination", "tergantung tujuan"),
         28,
         196,
       );
